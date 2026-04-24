@@ -1,0 +1,43 @@
+{
+  "id": "skill-check-request",
+  "title": "Skill Check Request",
+  "description": "Lets the GM send skill check requests to players through chat cards with normal, advantage, and disadvantage roll options.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Anthony Whitebeard"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/skill-check-request.js"
+  ],
+  "styles": [
+    "styles/skill-check-request.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "readme": "README.md",
+  "license": "LICENSE"
+}
