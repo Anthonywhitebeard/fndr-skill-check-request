@@ -1,5 +1,9 @@
 # Skill Check Request
 
+# Example
+<img width="374" height="605" alt="image" src="https://github.com/user-attachments/assets/672dfbb5-6cf4-4013-8d0b-d38c69851d40" />
+
+
 Foundry VTT v14 module for D&D5e. It lets the GM send a skill check request into chat and gives each targeted player buttons to roll the requested skill:
 
 - normal
